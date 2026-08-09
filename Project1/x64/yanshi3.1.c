@@ -15,5 +15,6 @@ int main(void)
 	printf("eat more to maintian your value.\n");
 
 	return 0;
-	//？
+
 }
+//yes ol
