@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="x64\yanshi3.1.cpp">
+    <ClCompile Include="x64\yanshi3.1.c">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
